@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makara | Resumen para Jurado Expotecnica Regional</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff&family=Yusei+Magic&display=swap" rel="stylesheet">
+ <style>
+  :root{
+    --azul:#004870; --cian:#008DC3; --fondo:#E6F7FA; --arena:#FAF8F6; --acento:#1D6B8C;
+  }
+  body{font-family:'Yusei Magic', system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:var(--fondo); color:var(--azul);}
+  header{background:var(--acento);}
+  header .brand{font-family:'DynaPuff', cursive; color:#fff; font-size:1.6rem; text-decoration:none}
+  header img{height:60px}
+  header a.nav-link{color:#fff!important}
+  .hero{position:relative; min-height:48vh; display:grid; place-items:center; text-align:center;}
+  .hero::before{content:""; position:absolute; inset:0; background:url('Logo%20de%20Makara.png') center/contain no-repeat; opacity:.05}
+  .hero .bg{position:absolute; inset:0; background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat; filter:contrast(1) saturate(1.1)}
+  .hero .overlay{position:absolute; inset:0; background:rgba(0,72,112,.6)}
+  .hero h1{position:relative; z-index:2; color:#fff; font-family:'DynaPuff', cursive; font-size:clamp(2rem,3.8vw,3rem)}
+  .hero p{position:relative; z-index:2; color:#f0fbff; max-width:900px}
+  .pill{background:#fff; border:1px solid #d9eef5; color:var(--azul); padding:.4rem .8rem; border-radius:999px; font-size:.9rem}
+  .highlight{background:var(--arena); border-left:6px solid var(--cian); border-radius:.5rem}
+  .badge-ods{background:#e1f4fb; color:var(--azul); border:1px solid #bfe7f6}
+  .section-title{font-family:'DynaPuff', cursive; color:var(--azul)}
+  .footer{background:#0e3b50; color:#e9fbff}
+  .small-muted{color:#4c6b7a; font-size:.95rem}
+  .price{font-weight:700; color:#0c6b91}
+  .sticky-toc{position:sticky; top:1rem}
+  .toc a{display:block; padding:.4rem .2rem; text-decoration:none; color:var(--azul)}
+  .toc a:hover{color:var(--cian)}
+  .accordion-button:focus{box-shadow:none}
+
+a.video-glow:hover {
+  background: linear-gradient(135deg, #00C6D4, #00A0C6);
+  box-shadow: 0 0 25px rgba(0, 174, 239, 0.6);
+  transform: scale(1.12);
+  transition: all 0.3s ease;
+}
+  }
+</style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="py-2">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a class="d-flex align-items-center gap-2 brand" href="#top">
+        <img src="Logo%20de%20Makara.png" alt="Logo Makara" onerror="this.src='https://dummyimage.com/120x60/004870/ffffff&text=Makara'">
+        <span>Makara</span>
+      </a>
+      <nav class="nav gap-2">
+        <a class="nav-link" href="#intro">Inicio</a>
+        <a class="nav-link" href="#problema">Problema</a>
+        <a class="nav-link" href="#solucion">Solución</a>
+        <a class="nav-link" href="#productos">Productos</a>
+        <a class="nav-link" href="#mercado">Mercado</a>
+        <a class="nav-link" href="#finanzas">Finanzas</a>
+        <a class="nav-link" href="#appweb">App & Web</a>
+        <a class="nav-link" href="#cierre">Cierre</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="bg"></div>
+    <div class="overlay"></div>
+    <div class="container py-5 position-relative" style="z-index:1">
+      <span class="pill mb-3 d-inline-flex align-items-center gap-2">Resumen para jurado · EXPOTEC Regional</span>
+      <h1 class="mb-3">Lleva el cambio contigo</h1>
+      <p class="lead mx-auto">Si eres juez y no recuerdas algún punto de nuestra idea de negocio, acá puedes encontrar toda la información brindada durante nuestra presentación</p>
+      <div class="mt-3 d-flex gap-2 justify-content-center flex-wrap">
+        <span class="badge rounded-pill text-bg-light border">ODS 12</span>
+        <span class="badge rounded-pill text-bg-light border">ODS 14</span>
+        <span class="badge rounded-pill text-bg-light border">Economía circular</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="container py-4">
+    <div class="row g-4">
+      <!-- TOC -->
+      <aside class="col-lg-3">
+        <div class="sticky-toc">
+          <div class="card shadow-sm">
+            <div class="card-body toc">
+              <h6 class="text-uppercase small mb-2">Índice rápido</h6>
+              <a href="#jurado">Preguntas al jurado</a>
+              <a href="#problema">Datos y problemática</a>
+              <a href="#solucion">Makara: solución</a>
+              <a href="#productos">Productos y precios</a>
+              <a href="#segmentos">Segmentos de clientes</a>
+              <a href="#marketing">Estrategia de marketing</a>
+              <a href="#operacion">Operación y equipo</a>
+              <a href="#competencia">Competencia y diferenciación</a>
+              <a href="#appweb">Aplicación y página web</a>
+              <a href="#finanzas">Estructura de costos e indicadores</a>
+              <a href="#cierre">Cierre</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <section class="col-lg-9">
+        <!-- Expotecnica 2025 -->
+        <div id="jurado" class="mb-4">
+          <h2 class="section-title h3">JURADO EN ESPAÑOL</h2>
+          <div class="highlight p-3">
+            <p class="mb-2">Muy buenos días, para iniciar el día de hoy nos gustaría preguntarles si ¿ustedes han visitado las costas de nuestro país y han visto la alta presencia de plásticos en zonas como Puntarenas?</p>
+            <p class="mb-2">Bueno, también me gustaría preguntarles si ¿conocen la problemática de la playa Guacalillo, (mostrar imagen) donde desemboca el río Tárcoles?</p>
+            <p class="mb-0">Y por último, me gustaría preguntarles si ¿sabían que Costa Rica es el principal importador de plásticos de TODA Centroamérica?</p>
+          </div>
+        </div>
+
+        <!-- PROBLEMA / DATOS -->
+        <div id="problema" class="mb-4">
+          <h2 class="section-title h3">Datos y problemática</h2>
+          <div class="accordion" id="acc-problema">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="p1"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#cp1">Producción y destino del plástico</button></h2>
+              <div id="cp1" class="accordion-collapse collapse show" data-bs-parent="#acc-problema">
+                <div class="accordion-body">
+                  <p>De acuerdo al programa de naciones unidas Cada día, generamos cerca de 550 toneladas de desechos plásticos, pero solo el 9% se recicla. Y lo más alarmante es que, el 80% termina en nuestros océanos, arrastrado por ríos, lluvias y viento y dando como resultado escenarios alarmantes como los que pudimos ver al incio.</p>
+                  <p>Pero esto no termina ahí. Aunque nuestro país posee el 3,5% de la biodiversidad marina mundial, nuestra huella ecológica excede en un 8% la capacidad de nuestro territorio para reponerse debido a problemas como el consumo desmedido y la mala gestión de residuos, especialmente el plástico, poniendo en peligro la vida de miles de especies marinas y el equilibrio de nuestros ecosistemas.</p>
+                  <p>No obstante, esta situación no es solo una problemática ambiental, ya que representa un problema para nuestra economía si consideramos que de acuerdo al ICT el 6,3% del PIB de la economía nacional es generada a partir del turismo en nuestras costas y bosques.</p>
+                  <p>Todo esto nos hizo pensar, ¿por qué si las costas son tan importantes no las estamos cuidando? y nos dimos que, En Costa Rica, la mayoría de iniciativas de reciclaje y educación ambiental se han enfocado en la Gran Área Metropolitana, dejando rezagadas a muchas comunidades costeras, especialmente las marginadas como Chacarita y El Roble, ubicadas en la provincia de Puntarenas. De manera que, quienes tienen el conocimiento, no tienen el mar; y quienes tienen el mar, no tienen el conocimiento.</p>
+                  <p>Como resultado, las personas que viven más cerca de la contaminación no cuentan con los recursos ni la educación para afrontarla, a pesar de ser quienes podrían convertirse en los verdaderos agentes de cambio.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SOLUCIÓN MAKARA -->
+        <div id="solucion" class="mb-4">
+          <h2 class="section-title h3">Makara: solución</h2>
+          <div class="highlight p-3 mb-3">
+            <p class="mb-2">De esta forma en medio de toda esta problemática y en una realidad en donde se estima que para el 2050 habrá más bolsas plásticas que peces en el mar nace MAKARA, una solución integral que busca contribuir al ODS12 producción y consumo sostenible y el ODS 14 protección de los océanos elaborados por la Organización de Naciones Unidas, teniendo como base la Ley de Gestión Integral de Residuos 8839 de la constitución política de nuestro país.</p>
+          </div>
+          <p>Nuestra empresa ofrece productos sostenibles y accesibles como peines a <strong>₡500</strong>, aretes a <strong>₡1,500</strong>, cartucheras a <strong>₡4,500</strong>, bolsos personales y totebags a <strong>₡6,500</strong>, y bolsos para laptop a <strong>₡8,000</strong>. Cada uno combina diseño, funcionalidad y precio justo, adaptándose a consumidores que valoran el consumo responsable y buscan artículos prácticos y con estilo. Pero esto es solo el comienzo, porque en MAKARA vamos más allá de vender un producto: trabajamos con jóvenes que recolectan plásticos en las playas, quienes los entregan a la empresa y reciben puntos en nuestra aplicación canjeables por productos de la marca, cuidando su economía y generando un beneficio mutuo.</p>
+          <p>También apoyamos a los emprendedores locales que se comprometen a mantener limpias sus comunidades costeras, brindándoles promoción digital en nuestras plataformas para que sus productos lleguen al mercado de la GAM, zona con mayor poder adquisitivo. Como complemento, reciben capacitaciones en reciclaje y gestión de residuos, lo que les permite convertirse en agentes de cambio dentro de sus comunidades. De las ventas de estos productos, MAKARA cobra únicamente un 10 %, que se reinvierte en campañas de reciclaje y capacitaciones, garantizando que el impacto social y ambiental crezca de forma sostenible. Finalmente, también trabajamos con la población de la GAM, compartiendo artículos y videos en redes sociales, nuestra app y página web, para educar sobre sostenibilidad, ya que gran parte de los plásticos que llegan al mar provienen de residuos mal gestionados en estas zonas urbanas.</p>
+        </div>
+
+        <!-- PRODUCTOS Y PRECIOS -->
+        <div id="productos" class="mb-4">
+          <h2 class="section-title h3">Productos y precios</h2>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle">
+              <thead class="table-light">
+                <tr><th>Producto</th><th>Precio</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Peines</td><td class="price">₡500</td></tr>
+                <tr><td>Aretes</td><td class="price">₡1,500</td></tr>
+                <tr><td>Cartucheras</td><td class="price">₡4,500</td></tr>
+                <tr><td>Bolsos personales / Totebags</td><td class="price">₡6,500</td></tr>
+                <tr><td>Bolsos para laptop</td><td class="price">₡8,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- SEGMENTOS -->
+        <div id="segmentos" class="mb-4">
+          <h2 class="section-title h3">Segmentos de clientes</h2>
+          <p>A partir del análisis de mercado, se identificaron tres segmentos principales de clientes. Primero, los aliados emprendedores, jóvenes y adultos de 14 a 59 años en comunidades como Chacarita, El Roble y Barranca, que buscan ingresos estables y promoción de sus productos, aunque enfrentan barreras tecnológicas y poco poder adquisitivo dentro de su entorno. Segundo, los recolectores de plástico, también entre 14 y 59 años, que participan ocasionalmente en campañas, interesados en ingresos extra y beneficios inmediatos como el canje de puntos. Y tercero, los consumidores finales, ubicados en la GAM, con edades de 12 a 59 años, estudiantes y ejecutivos con poder adquisitivo medio o alto, que valoran la sostenibilidad, buscan diseño atractivo y precio justo, y realizan la mayoría de sus compras de manera digital. Esta segmentación evidencia comprensión de nuestros clientes.</p>
+        </div>
+
+        <!-- MARKETING -->
+        <div id="marketing" class="mb-4">
+          <h2 class="section-title h3">Plan de marketing y demanda</h2>
+          <p>Mediante nuestro plan de marketing, hemos definido estrategias claras: para atraer clientes, aplicamos promoción digital en redes sociales, página web y aplicación móvil, enfocándonos en los consumidores de la GAM que buscan sostenibilidad y estilo; para la promoción del negocio, desarrollamos campañas en redes, un sistema de recompensas en la app, así como una página web y para la generación de demanda, ofrecemos productos funcionales y atractivos hechos con plástico reciclado, fidelización mediante puntos canjeables y reinversión del 10 % en campañas ambientales, además de experiencias personalizadas para nuestros usuarios.</p>
+<div class="text-center mt-3">
+  <a href="https://makaraeco.github.io/index.html" target="_blank" class="video-btn"> Ver las experiencias personalizadas para el usuario</a>
+</div>
+          <p>Estos medios son los óptimos para llegar a los clientes, porque el análisis de mercado demuestra que nuestra población meta de 12 a 59 años prefiere el comercio electrónico, por lo que nuestros productos estarán disponibles en la web, con pagos digitales y envíos mediante Correos de Costa Rica. Además, aplicamos estrategias de atracción a corto plazo, como campañas digitales y recompensas, y a largo plazo, como alianzas estratégicas y puntos canjeables, que fomentan la fidelización y el crecimiento sostenido.</p>
+          <p>De esta manera, MAKARA argumenta con solidez su valor en el mercado, ya que no solo vende productos, sino que conecta comunidades costeras con consumidores responsables, impulsa educación ambiental en la GAM y protege directamente nuestros océanos. Así, nuestros productos y servicios se adaptan a las necesidades de cada segmento: brindando compras digitales y diseño atractivo a los consumidores finales, acceso a mercados y capacitación a los emprendedores costeros, y beneficios inmediatos a los recolectores.</p>
+        </div>
+
+        <!-- FINANZAS / COSTOS -->
+        <div id="finanzas" class="mb-4">
+          <h2 class="section-title h3">Estructura de costos e indicadores</h2>
+          <div class="accordion" id="acc-finanzas">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f1"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#cf1">Estructura de costos</button></h2>
+              <div id="cf1" class="accordion-collapse collapse show" data-bs-parent="#acc-finanzas">
+                <div class="accordion-body">
+                  <p>La estructura de costos de Makara incluye, dentro de los costos fijos mensuales, el pago de 10 puestos de medio tiempo, cargas sociales, alquiler y depreciación de equipos como computadoras, máquinas de coser y herramientas, sumando aproximadamente <strong>₡1,045,600</strong> al mes.</p>
+                  <p>Por otra parte, los costos variables, ligados directamente a la fabricación, alcanzan unos <strong>₡213,800</strong> al mes e incluyen la materia prima, es decir, lo que le cuesta a la empresa producir cada artículo: ₡1,195 una mochila, ₡50 un peine, ₡540 una gorra, ₡883 un bolso para laptop, ₡981 una totebag y ₡906 un bolso personal.</p>
+                  <p>Con esta base, el punto de equilibrio mensual se ubica en <strong>₡395,600</strong>, equivalente a vender entre 15 y 40 unidades. Esto nos permite mantener un margen de beneficio promedio del <strong>46 %</strong>, lo que significa que casi la mitad del precio de venta de cada producto corresponde a utilidad para la empresa.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f2"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#cf2">Estudio económico y proyecciones</button></h2>
+              <div id="cf2" class="accordion-collapse collapse" data-bs-parent="#acc-finanzas">
+                <div class="accordion-body">
+                  <p>Ahora bien, mediante el estudio económico se determina que el proyecto requiere una inversión inicial de <strong>₡1,595,277</strong>, financiada por las tres accionistas fundadoras. En el primer año se proyectan ingresos por <strong>₡17,3 millones</strong>, frente a costos fijos de <strong>₡11,5 millones</strong> y variables de <strong>₡2,3 millones</strong>, generando una utilidad aproximada de <strong>₡15 millones</strong>. En el periodo de 10 años los ingresos suman <strong>₡219,9 millones</strong> y las utilidades netas <strong>₡193 millones</strong>.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f3"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#cf3">Indicadores financieros</button></h2>
+              <div id="cf3" class="accordion-collapse collapse" data-bs-parent="#acc-finanzas">
+                <div class="accordion-body">
+                  <p>Por otra parte, los indicadores financieros se calcularon en un horizonte de 5 años, mostrando la recuperación de la inversión en apenas <strong>1,38 meses</strong> y una ganancia neta equivalente al <strong>86 %</strong> de las ventas, es decir, que, de cada 100 colones en ventas, 86 quedan como utilidad después de cubrir todos los costos. El ROI evidencia que por cada colón invertido se generan <strong>43 colones</strong> de ganancia, la TIR con un <strong>773 %</strong> refleja que el capital invertido se multiplica varias veces cada año, y el VAN demuestra que el proyecto genera más de <strong>₡56 millones</strong> de valor adicional en 5 años, muy por encima de la inversión inicial.</p>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f4"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#cf4">Modelo de economía circular</button></h2>
+              <div id="cf4" class="accordion-collapse collapse" data-bs-parent="#acc-finanzas">
+                <div class="accordion-body">
+                  <p>Lo increíble de esta idea de negocios y lo que hace que sea altamente rentable y sostenible es que está creada bajo una economía circular, de manera que todo es ganancia ya que no generamos residuos; la materia prima es donada por las comunidades costeras, y los desechos del proceso productivo son vendidos a centros de acopio como lo es nuestro aliado estratégico PLYCEM. Así, obtenemos ingresos por tres vías: La venta de productos reciclados, La venta del material sobrante y El posicionamiento y promoción digital de emprendimientos aliados.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OPERACIÓN Y EQUIPO -->
+        <div id="operacion" class="mb-4">
+          <h2 class="section-title h3">Operación y equipo</h2>
+          <p>Actualmente para la operación de la empresa contamos con un equipo fundador compuesto por tres personas, distribuidas en seis áreas clave:</p>
+          <ul>
+            <li><strong>Gerencia General y Tecnología (TIC’s)</strong> a cargo de Kendra,</li>
+            <li><strong>Contabilidad y Sostenibilidad</strong>, lideradas por Melany,</li>
+            <li><strong>Producción y Marketing</strong>, desarrolladas por Ariana.</li>
+          </ul>
+          <p>¡Pero esto es solo el comienzo! Nuestro modelo de negocio está diseñado para escalar. Proyectamos la expansión a 10 puestos clave, especialmente en las áreas de producción y finanzas, lo que nos permitirá aumentar la capacidad operativa, diversificar nuestros productos y llevar MAKARA a un nuevo nivel.</p>
+          <p>Además, MAKARA opera con un sistema de stock inteligente. Esto significa que siempre contamos con suficiente materia prima para cubrir al menos un mes de producción anticipada. Este enfoque nos permite responder de forma inmediata a un aumento en la demanda sin detener nuestra producción. Si las ventas se disparan, utilizamos esa reserva, activamos campañas de recolección en las comunidades costeras y reabastecemos nuestros insumos sin afectar los tiempos de entrega ni la calidad del producto. Este sistema no solo garantiza eficiencia, sino que también refuerza nuestro compromiso con la sostenibilidad y la participación activa de nuestras comunidades aliadas.</p>
+        </div>
+
+        <!-- COMPETENCIA -->
+        <div id="competencia" class="mb-4">
+          <h2 class="section-title h3">Competencia y diferenciación</h2>
+          <p>En cuanto a la competencia A diferencia de empresas como Green Wave o TRETZE SHOES, ubicadas en San José, que se enfocan únicamente en la venta de artículos reciclados —como cosmetiqueras ecológicas a ₡8.000 o bolsos de plástico reciclado a ₡23.900—, en MAKARA encontramos una oportunidad de diferenciarnos al construir una relación más profunda con nuestros clientes. Nuestra ventaja competitiva radica en que no solo vendemos productos, sino que generamos impacto social, ambiental y económico en comunidades costeras, conectando directamente a los emprendedores locales con el mercado de la GAM y ofreciendo al consumidor final un valor agregado que la competencia no brinda, un sentido de pertenencia a la marca y un incentivo social por cada compra.</p>
+        </div>
+
+        <!-- APP & WEB -->
+        <div id="appweb" class="mb-4">
+          <h2 class="section-title h3">Aplicación móvil y página web</h2>
+          <p>Es por eso que, desarrollamos una aplicación móvil interactiva que ofrece una sección informativa donde el usuario puede aprender sobre reciclaje, protección de los océanos y formas de reducir su consumo diario. Esta información se presenta a través de videos y artículos elaborados por nuestro equipo, incluyendo testimonios reales y datos respaldados por la ONU y sus Objetivos de Desarrollo Sostenible (ODS).</p>
+          <p>Inspirados en el enfoque del método Montessori, también creamos una sección de mini juegos y trivias, con el objetivo de que el aprendizaje sea una experiencia divertida y accesible para todos.</p>
+          <p>Además, la app cuenta con un espacio exclusivo para el canjeo de puntos de nuestros recolectores costeros, así como con un catálogo virtual de productos y un sistema de autogestión de compra. El cliente simplemente selecciona lo que desea adquirir, lo agrega al carrito, genera la factura digital, realiza el pago, envía el comprobante y a partir de ahí se gestiona su pedido.</p>
+          <p>Por último, incluimos un apartado especial para quienes ya han contribuido con la marca: nuestros clientes. En la parte trasera de cada producto hay un código QR que, al escanearse en la app, muestra la historia detrás de ese artículo y detalla qué animales ha ayudado a salvar, creando así una conexión emocional entre el usuario y el impacto real de su compra.</p>
+<div class="text-center my-5">
+  <a href="https://makaraeco.github.io/index.html" target="_blank"class="video-glow" 
+     style="background: linear-gradient(135deg, #00A0C6, #006B8E); 
+            color: #fff; 
+            padding: 12px 28px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+            transition: all 0.3s ease;">
+    Ver página del producto
+  </a>
+</div>
+</div>
+          <p>¡Y para seguir marcando la diferencia! No nos quedamos solo con una app… también desarrollamos una página web completa e intuitiva, donde cada visita es una nueva oportunidad para descubrir, aprender y ser parte del cambio que proponemos con MAKARA, reflejando todo lo que somos y hacia dónde vamos.</p>
+          <p>En nuestra página web podrás encontrar de primera entrada el logo de nuestra empresa, junto con el slogan y la descripción de nuestro negocio, así como un botón que, una vez que la app este publicada en playstore al dar click dirigirá al usuario a la pestaña de descarga, más abajo en la misma pantalla se encuentra la descripción de qué es lo que hace nuestra app, así como una lista de los productos de la marca junto con sus fotos, descripciones y precios, al dar click en el botón de comprar la página dirige al usuario al chat de WhatsApp de la empresa en donde un mensaje predeterminado está listo para enviarse y avisando a nuestra empresa que la persona está interesada en adquirir el producto que marcó en la página web.</p>
+          <p>En la siguiente pestaña de nuestra página web se encuentra la sección dedicada a nuestros preciados agentes de cambio, mediante el botón que muestra la pantalla se puede acceder al Instagram oficial de MAKARA, en donde el usuario podrá conocer a nuestros aliados y nuestra razón de ser de una manera más directa.</p>
+          <p>En la parte de abajo se encuentra una sección con el logo y nombre de cada uno de los emprendimientos que MAKARA impulsa, al dar click en alguno se abre un catálogo de los productos que ese emprendimiento ofrece y también se explica la manera en la que estos emprendedores están contribuyendo al medio ambiente.</p>
+          <p>Al dar click en el botón comprar se abre el chat de WhatsApp de nuestra empresa en donde el mesaje predeterminado indica el nombre del emprendimiento y el articulo que el cliente está interesado en adquirir.</p>
+          <p>Por ultimo nuestra página web cuenta con una pestaña a la que decidimos nombrar: Historias del océano, en la que las personas podrán ver historias reales, cuentos y artículos informativos respecto a la contaminación del mar y sus efectos, de mismo modo en esta sección nos enfocamos mucho en dar visibilidad a todos los animales marinos que están en peligro debido a la creciente contaminación por plásticos y damos ejemplos reales como lo es el Baiji, un delfín que se extinguió debido a la contaminación de sus aguas y nos deja una clara advertencia de por qué debemos de empezar a actuar.</p>
+        </div>
+
+        <!-- CIERRE -->
+        <div id="cierre" class="mb-5">
+          <h2 class="section-title h3">Cierre</h2>
+          <div class="highlight p-3">
+            <p>Para cerrar por el día de hoy, queremos recordarles que en MAKARA no solo proponemos una solución ambiental, sino una oportunidad real de cambio social y económico para quienes más lo necesitan.  Porque creemos que cada acción cuenta, que cada bolsa reciclada tiene una historia, y que cada comunidad costera tiene el poder de convertirse en un agente de cambio, porque en un país que vive del mar, no podemos darnos el lujo de darle la espalda.</p>
+            <p>Hoy los invitamos a imaginar un futuro donde nuestras playas estén limpias, nuestras comunidades empoderadas y nuestros océanos llenos de vida, recordemos que MAKARA es solo el comienzo… porque el verdadero cambio inicia por cada uno de nosotros.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div>
+        <strong>Makara</strong> · Proyecto de Ingeniería Ambiental · <span class="small">CTP de Santa Eulalia</span>
+      </div>
+      <div class="small">
+        <a class="link-light text-decoration-none" href="#intro">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
